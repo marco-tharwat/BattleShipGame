@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BattleShipLibrary", "BattleShipLibrary\BattleShipLibrary.csproj", "{D3821D4F-1329-4DD1-BB9E-79CAC8AE2699}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BattleShip", "BattleShip\BattleShip.csproj", "{D75CB900-5777-4F4D-AAFD-446760ADDBF5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D3821D4F-1329-4DD1-BB9E-79CAC8AE2699}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3821D4F-1329-4DD1-BB9E-79CAC8AE2699}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3821D4F-1329-4DD1-BB9E-79CAC8AE2699}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3821D4F-1329-4DD1-BB9E-79CAC8AE2699}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D75CB900-5777-4F4D-AAFD-446760ADDBF5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D75CB900-5777-4F4D-AAFD-446760ADDBF5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D75CB900-5777-4F4D-AAFD-446760ADDBF5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D75CB900-5777-4F4D-AAFD-446760ADDBF5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5AC78B6C-8215-4D10-AF30-F72152EC5628}
+	EndGlobalSection
+EndGlobal
